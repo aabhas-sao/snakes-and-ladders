@@ -1,0 +1,6 @@
+.idea
+.gradle
+gradle-wrapper.jar
+build
+*.iml
+*.log
